@@ -10,15 +10,12 @@ Commission app: Enzo Santos
 
 ## Requirements
 
-- asgiref
+- Python
 - Django
-- sqlparse
-- tzdata
 - pillow
 - django-environ
-- Python
-- HTML/CSS
 - SQLite
+- HTML/CSS
 
 ## Setup
 
